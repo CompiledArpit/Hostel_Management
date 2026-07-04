@@ -1,0 +1,19 @@
+# Dependency directories
+node_modules/
+/backend/node_modules/
+/frontend/node_modules/
+
+# Environment files (sensitive credentials)
+.env
+/backend/.env
+
+# Build outputs
+/frontend/dist/
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# Operating System files
+.DS_Store
+Thumbs.db
